@@ -1,0 +1,111 @@
+{
+  "app": {
+    "title": "模仿挑戰",
+    "tagline": "每個選擇都塑造你的命運"
+  },
+  "nav": {
+    "home": "首頁",
+    "play": "遊玩",
+    "restart": "重新開始"
+  },
+  "home": {
+    "title": "模仿挑戰",
+    "subtitle": "互動式冒險遊戲",
+    "start": "新遊戲",
+    "continue": "繼續遊戲"
+  },
+  "game": {
+    "chapter": "第{n}章",
+    "choices": "你要怎麼做？",
+    "back": "返回",
+    "progress": "步數：{count}",
+    "loading": "載入中..."
+  },
+  "ending": {
+    "good": {
+      "title": "勝利！",
+      "message": "你找到了你一直在尋找的東西。冒險以勝利告終。"
+    },
+    "bad": {
+      "title": "遊戲結束",
+      "message": "黑暗吞噬了你。也許另一條路通向救贖。"
+    },
+    "neutral": {
+      "title": "旅途的終點",
+      "message": "你回來時比以前更睿智。森林仍然守護著它的秘密。"
+    },
+    "finalScene": "最終場景",
+    "restart": "再玩一次",
+    "home": "返回首頁"
+  },
+  "scenes": {
+    "start": {
+      "title": "神秘森林",
+      "content": "你站在一片古老森林的邊緣。扭曲的樹木伸向天空，樹枝在低聲訴說著秘密。兩條小路在你面前分叉——一條消失在陰影中，另一條沐浴在金色的光芒中。",
+      "choices": [
+        { "id": "go_left", "text": "走陰暗的小路", "nextSceneId": "path_left" },
+        { "id": "go_right", "text": "沿著明亮的陽光小道前行", "nextSceneId": "path_right" }
+      ]
+    },
+    "path_left": {
+      "title": "黑暗小路",
+      "content": "陰影將你完全吞噬。周圍迴響著奇怪的聲音——遠處的咆哮聲、樹枝折斷的聲音。你的眼睛逐漸適應了黑暗。前方，一棵巨大的古樹散發著縹緲的光芒。你的左側，是一個洞穴入口。",
+      "choices": [
+        { "id": "tree", "text": "靠近那棵發光的古樹", "nextSceneId": "ancient_tree" },
+        { "id": "cave", "text": "進入黑暗的洞穴", "nextSceneId": "hidden_cave" }
+      ]
+    },
+    "path_right": {
+      "title": "明亮草地",
+      "content": "當你走進美麗的草地時，陽光溫暖了你的臉龐。五顏六色的花朵在微風中搖曳。遠處升起炊煙——有個村莊！但附近，你注意到一塊刻有古代雕紋的奇特石頭。",
+      "choices": [
+        { "id": "village", "text": "朝村莊走去", "nextSceneId": "village" },
+        { "id": "stone", "text": "檢查那塊古代雕刻石", "nextSceneId": "ancient_tree" }
+      ]
+    },
+    "ancient_tree": {
+      "title": "古老的樹",
+      "content": "這棵樹散發著溫暖與智慧。它的樹皮上刻滿了無數的符號。樹內傳來一個聲音：「尋找根部深處隱藏的東西。」你注意到附近被翻動過的泥土——還有在月光中閃閃發光的東西。",
+      "choices": [
+        { "id": "dig", "text": "在樹根下挖掘", "nextSceneId": "treasure" },
+        { "id": "leave", "text": "退後並回家", "nextSceneId": "peaceful_home" }
+      ]
+    },
+    "hidden_cave": {
+      "title": "隱藏的洞穴",
+      "content": "洞穴散發著潮濕泥土的氣味，還有另一種氣味——危險的氣息。你的火把閃爍著。在洞穴深處，兩隻發光的眼睛盯著你看。那個生物發出低沉而威脅性的咆哮聲。你可以逃跑，或者堅守陣地。",
+      "choices": [
+        { "id": "run", "text": "盡快逃跑", "nextSceneId": "peaceful_home" },
+        { "id": "fight", "text": "堅守陣地，正面迎戰", "nextSceneId": "monster" }
+      ]
+    },
+    "village": {
+      "title": "村莊",
+      "content": "村民們熱情地歡迎你。他們講述著森林的故事——隱藏的寶藏、古老的守護者，以及那些再也沒有回來的人。一位長老握著你的手：「旅人，你現在回到家了。」",
+      "choices": [
+        { "id": "stay", "text": "留在村莊休息", "nextSceneId": "peaceful_home" }
+      ]
+    },
+    "monster": {
+      "title": "黑暗怪物",
+      "content": "那個生物從黑暗中撲出來——一個毫無憐憫的巨大暗影獸。你最後的念頭是那條你選擇不走的陽光小道……",
+      "choices": [],
+      "isEnding": true,
+      "endingType": "bad"
+    },
+    "treasure": {
+      "title": "古代寶藏",
+      "content": "埋藏在古老根部下面，你發現了一個裝滿發光文物的寶箱——早已被遺忘的文明遺物。當你領取獎勵時，森林精靈開始歌唱。你找到了幾乎無人能發現的東西。",
+      "choices": [],
+      "isEnding": true,
+      "endingType": "good"
+    },
+    "peaceful_home": {
+      "title": "回到家",
+      "content": "你走出森林，只帶著回憶和智慧。星星引導你回家。有些冒險的結局不是寶藏，而是知道自己活下來的那份寧靜。",
+      "choices": [],
+      "isEnding": true,
+      "endingType": "neutral"
+    }
+  }
+}
