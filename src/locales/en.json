@@ -1,0 +1,111 @@
+{
+  "app": {
+    "title": "Mimic Challenge",
+    "tagline": "Every choice shapes your fate"
+  },
+  "nav": {
+    "home": "Home",
+    "play": "Play",
+    "restart": "Restart"
+  },
+  "home": {
+    "title": "Mimic Challenge",
+    "subtitle": "An interactive adventure",
+    "start": "New Game",
+    "continue": "Continue"
+  },
+  "game": {
+    "chapter": "Chapter {n}",
+    "choices": "What will you do?",
+    "back": "Go Back",
+    "progress": "Steps: {count}",
+    "loading": "Loading..."
+  },
+  "ending": {
+    "good": {
+      "title": "Victory!",
+      "message": "You found what you were looking for. The adventure ends in triumph."
+    },
+    "bad": {
+      "title": "Game Over",
+      "message": "The darkness consumed you. Perhaps another path leads to salvation."
+    },
+    "neutral": {
+      "title": "Journey's End",
+      "message": "You return wiser than before. The forest holds its secrets still."
+    },
+    "finalScene": "Final Scene",
+    "restart": "Play Again",
+    "home": "Return Home"
+  },
+  "scenes": {
+    "start": {
+      "title": "The Mysterious Forest",
+      "content": "You stand at the edge of an ancient forest. Twisted trees reach skyward, their branches whispering secrets. Two paths diverge before you — one disappearing into shadow, the other bathed in golden light.",
+      "choices": [
+        { "id": "go_left", "text": "Take the dark, shadowed path", "nextSceneId": "path_left" },
+        { "id": "go_right", "text": "Follow the bright, sunlit trail", "nextSceneId": "path_right" }
+      ]
+    },
+    "path_left": {
+      "title": "The Dark Path",
+      "content": "The shadows swallow you whole. Strange sounds echo around you — a distant roar, the snap of branches. Your eyes adjust to the darkness. Ahead, a massive ancient tree glows with an ethereal light. To your left, the entrance to a cave.",
+      "choices": [
+        { "id": "tree", "text": "Approach the glowing ancient tree", "nextSceneId": "ancient_tree" },
+        { "id": "cave", "text": "Enter the dark cave", "nextSceneId": "hidden_cave" }
+      ]
+    },
+    "path_right": {
+      "title": "The Bright Meadow",
+      "content": "Sunlight warms your face as you emerge into a beautiful meadow. Colorful flowers sway in the breeze. Smoke rises in the distance — a village! But nearby, you notice a peculiar stone with ancient carvings.",
+      "choices": [
+        { "id": "village", "text": "Head toward the village", "nextSceneId": "village" },
+        { "id": "stone", "text": "Examine the ancient carved stone", "nextSceneId": "ancient_tree" }
+      ]
+    },
+    "ancient_tree": {
+      "title": "The Ancient Tree",
+      "content": "The tree radiates warmth and wisdom. Its bark is carved with countless symbols. A voice speaks from within: 'Seek what is hidden beneath the roots.' You notice disturbed earth nearby — and something gleaming in the moonlight.",
+      "choices": [
+        { "id": "dig", "text": "Dig beneath the roots", "nextSceneId": "treasure" },
+        { "id": "leave", "text": "Back away and head home", "nextSceneId": "peaceful_home" }
+      ]
+    },
+    "hidden_cave": {
+      "title": "The Hidden Cave",
+      "content": "The cave smells of damp earth and something else — danger. Your torch flickers. Deep within, two glowing eyes stare back at you. The creature growls, low and menacing. You could run, or stand your ground.",
+      "choices": [
+        { "id": "run", "text": "Run as fast as you can", "nextSceneId": "peaceful_home" },
+        { "id": "fight", "text": "Stand your ground and face it", "nextSceneId": "monster" }
+      ]
+    },
+    "village": {
+      "title": "The Village",
+      "content": "The villagers welcome you warmly. They tell stories of the forest — of hidden treasures, ancient guardians, and those who never returned. An elder takes your hand: 'You are home now, traveler.'",
+      "choices": [
+        { "id": "stay", "text": "Stay and rest in the village", "nextSceneId": "peaceful_home" }
+      ]
+    },
+    "monster": {
+      "title": "The Dark Monster",
+      "content": "The creature lunges from the darkness — a massive shadow beast with no mercy. Your last thought is of the sunlit path you chose not to take...",
+      "choices": [],
+      "isEnding": true,
+      "endingType": "bad"
+    },
+    "treasure": {
+      "title": "The Ancient Treasure",
+      "content": "Buried beneath ancient roots, you uncover a chest of glowing artifacts — relics of a civilization long forgotten. The forest spirits sing as you claim your reward. You have found what few ever discover.",
+      "choices": [],
+      "isEnding": true,
+      "endingType": "good"
+    },
+    "peaceful_home": {
+      "title": "Return Home",
+      "content": "You emerge from the forest, carrying nothing but memories and wisdom. The stars guide you home. Some adventures end not with treasure, but with the quiet peace of knowing you survived.",
+      "choices": [],
+      "isEnding": true,
+      "endingType": "neutral"
+    }
+  }
+}

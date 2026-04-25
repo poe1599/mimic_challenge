@@ -1,0 +1,111 @@
+{
+  "app": {
+    "title": "ミミックチャレンジ",
+    "tagline": "すべての選択が運命を形作る"
+  },
+  "nav": {
+    "home": "ホーム",
+    "play": "プレイ",
+    "restart": "リスタート"
+  },
+  "home": {
+    "title": "ミミックチャレンジ",
+    "subtitle": "インタラクティブなアドベンチャー",
+    "start": "新しいゲーム",
+    "continue": "続きから"
+  },
+  "game": {
+    "chapter": "第{n}章",
+    "choices": "どうしますか？",
+    "back": "戻る",
+    "progress": "ステップ: {count}",
+    "loading": "読み込み中..."
+  },
+  "ending": {
+    "good": {
+      "title": "勝利！",
+      "message": "あなたは探し求めていたものを見つけました。冒険は勝利で幕を閉じます。"
+    },
+    "bad": {
+      "title": "ゲームオーバー",
+      "message": "闇があなたを飲み込みました。別の道が救いへと続いているかもしれません。"
+    },
+    "neutral": {
+      "title": "旅の終わり",
+      "message": "あなたは以前より賢くなって戻ってきました。森はまだその秘密を守っています。"
+    },
+    "finalScene": "最終シーン",
+    "restart": "もう一度プレイ",
+    "home": "ホームへ戻る"
+  },
+  "scenes": {
+    "start": {
+      "title": "神秘の森",
+      "content": "あなたは古代の森の端に立っています。ねじれた木々が空に向かって伸び、その枝が秘密をささやいています。目の前に二つの道が分かれています――一つは影に消え、もう一つは黄金の光に浴びています。",
+      "choices": [
+        { "id": "go_left", "text": "暗い影の道を進む", "nextSceneId": "path_left" },
+        { "id": "go_right", "text": "明るい日当たりの良い道を歩く", "nextSceneId": "path_right" }
+      ]
+    },
+    "path_left": {
+      "title": "暗い道",
+      "content": "影があなたを飲み込みます。周囲には奇妙な音が響いています――遠くのうなり声、枝が折れる音。目が暗闇に慣れてきます。前方に、巨大な古木が幽玄な光を放っています。左には洞窟の入り口が見えます。",
+      "choices": [
+        { "id": "tree", "text": "光り輝く古木に近づく", "nextSceneId": "ancient_tree" },
+        { "id": "cave", "text": "暗い洞窟に入る", "nextSceneId": "hidden_cave" }
+      ]
+    },
+    "path_right": {
+      "title": "明るい草原",
+      "content": "美しい草原に出ると、日差しが顔を温めます。色とりどりの花が風に揺れています。遠くに煙が上がっています――村があります！でも近くに、古代の彫刻が施された奇妙な石があることに気づきます。",
+      "choices": [
+        { "id": "village", "text": "村に向かう", "nextSceneId": "village" },
+        { "id": "stone", "text": "古代の彫刻石を調べる", "nextSceneId": "ancient_tree" }
+      ]
+    },
+    "ancient_tree": {
+      "title": "古代の木",
+      "content": "木は温かみと知恵を放っています。その樹皮には無数のシンボルが刻まれています。内側から声が聞こえます：「根の下に隠されているものを探せ。」近くには掘り返された土があり――月明かりの中で何かが光っています。",
+      "choices": [
+        { "id": "dig", "text": "根の下を掘る", "nextSceneId": "treasure" },
+        { "id": "leave", "text": "引き返して家に向かう", "nextSceneId": "peaceful_home" }
+      ]
+    },
+    "hidden_cave": {
+      "title": "隠された洞窟",
+      "content": "洞窟は湿った土と何か別のもの――危険の匂いがします。松明が揺れます。奥深くから、二つの光る目があなたを見つめています。生き物は低く唸り声を上げています。逃げることも、立ち向かうこともできます。",
+      "choices": [
+        { "id": "run", "text": "できるだけ速く逃げる", "nextSceneId": "peaceful_home" },
+        { "id": "fight", "text": "立ち向かって正面から戦う", "nextSceneId": "monster" }
+      ]
+    },
+    "village": {
+      "title": "村",
+      "content": "村人たちは温かく迎えてくれます。彼らは森の物語を語ります――隠された宝、古代の守護者、そして二度と戻らなかった者たちの話を。長老があなたの手を握ります：「あなたは今、家にいます、旅人よ。」",
+      "choices": [
+        { "id": "stay", "text": "村に留まって休む", "nextSceneId": "peaceful_home" }
+      ]
+    },
+    "monster": {
+      "title": "闇の怪物",
+      "content": "生き物が暗闇から飛び出してきます――慈悲のない巨大な影の獣。最後の思いは、選ばなかった日当たりの良い道のことでした……",
+      "choices": [],
+      "isEnding": true,
+      "endingType": "bad"
+    },
+    "treasure": {
+      "title": "古代の宝",
+      "content": "古い根の下に埋もれていたのは、輝く遺物が詰まった箱――遠い昔に忘れ去られた文明の遺品でした。あなたが報酬を手にすると、森の精霊たちが歌います。ほとんどの人が発見できないものを見つけたのです。",
+      "choices": [],
+      "isEnding": true,
+      "endingType": "good"
+    },
+    "peaceful_home": {
+      "title": "家に帰る",
+      "content": "あなたは森から出てきます、記憶と知恵だけを持って。星があなたを家へと導きます。冒険は宝ではなく、生き延びたという静かな平和で終わることもあります。",
+      "choices": [],
+      "isEnding": true,
+      "endingType": "neutral"
+    }
+  }
+}
